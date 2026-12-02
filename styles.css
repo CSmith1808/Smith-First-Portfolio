@@ -10,5 +10,101 @@ green= #557244
 /* GLOBAL (base) MOBILE FIRST */
 body {
     background-color: #724573;
+    color: #b7c8ad;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
 
+}
+
+@media screen and (min-width: 755px) {
+    body {
+        grid-template-columns: (2, 1fr);
+    }
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    font-weight: bold;
+    font-style: sans-serif;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: #b7c8ad;
+    padding: 0.5rem 1.25rem;
+    color: #735f45;
+    border: 5px solid #735f45;
+
+}
+
+nav a:hover {
+    background-color: #557244;
+    color: #b7c8ad; 
+}
+
+.card_row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    
+}
+
+.card_row > section {
+    flex: 1 1 200px;
+    padding: 1rem;
+    border: 5px solid #735f45;
+    background-color: #456273;
+}
+
+.github {
+    text-align: center;
+    color: #724573;
+    background-color:#735f45;
+    padding: .5rem;
+}
+
+.github a {
+    color: #b7c8ad;
+    text-decoration: none;
+}
+
+.github a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-bottom: .5rem;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.explore {
+    background-color: #456273;
+    padding: 1rem;
+}
+
+.create {
+    background-color: #557244;
+    padding: 1rem;
+    text-align: center;
+}
+
+.connect {
+    background-color: #735f45;
+    padding: 1rem;
+    text-align: right;
+}
+
+.email a {
+    background-color: #557244;
+    padding: .5rem;
+    text-align: center;
+    text-decoration: none;
+    color: #b7c8ad;
 }
