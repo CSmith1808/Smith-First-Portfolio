@@ -108,3 +108,12 @@ h1 {
     text-decoration: none;
     color: #b7c8ad;
 }
+
+.email a:hover {
+    background-color: #b7c8ad;
+    color: #557244;
+}
+
+.email, .proj_intro, .about_intro {
+    text-align: center;
+}
